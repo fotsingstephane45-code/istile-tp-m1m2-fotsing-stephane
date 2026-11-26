@@ -9,10 +9,9 @@ import {
     majNote 
 } from "./etudiants.js";
 import { chargerUtilisateurs, chargerUtilisateur } from "./charger.js";
-
 // Ligne de secours si pas d'Internet (à décommenter si besoin)
-// import simulerFetch from "../outils/simulerFetch.js";
-// globalThis.fetch = simulerFetch;
+import simulerFetch from "../outils/simulerFetch.js";
+globalThis.fetch = simulerFetch;
 
 async function lancerApplication() {
     // 1. Charger les données du fichier JSON local
